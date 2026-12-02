@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T22:18:27Z",
+  "generated_utc": "2026-12-02T10:45:31Z",
   "errors": [
     "us2y: use treasury / treasury: HTTP Error 404: Not Found",
     "hy_oas: The read operation timed out"
@@ -99,11 +99,11 @@
     "max20_date": "2026-11-20"
   },
   "fear_greed": {
-    "score": 35.0,
+    "score": 30.8,
     "rating": "fear",
-    "timestamp": "2026-12-01T22:02:22+00:00",
-    "prev_close": 29.1,
-    "prev_week": 11.0
+    "timestamp": "2026-12-02T10:27:01+00:00",
+    "prev_close": 35.0,
+    "prev_week": 20.9
   },
   "breadth": {
     "date": "2026-12-01",
@@ -129,7 +129,7 @@
     "missing": []
   },
   "usdkrw": {
-    "date": "2026-12-01",
-    "value": 1327.5
+    "date": "2026-12-02",
+    "value": 1328.3
   }
 }
