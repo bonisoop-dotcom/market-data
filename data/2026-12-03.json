@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-03T21:09:53Z",
+  "generated_utc": "2026-12-03T21:25:47Z",
   "errors": [
     "us2y: use treasury / treasury: HTTP Error 404: Not Found",
     "hy_oas: The read operation timed out"
   ],
   "SOXL": {
     "date": "2026-12-03",
-    "close": 47.69,
+    "close": 47.62,
     "prev_close": 42.1,
-    "chg_pct": 13.27,
+    "chg_pct": 13.11,
     "last10": {
       "11/19": 45.3,
       "11/20": 30.88,
@@ -19,12 +19,12 @@
       "11/30": 39.6,
       "12/01": 45.67,
       "12/02": 42.1,
-      "12/03": 47.69
+      "12/03": 47.62
     },
     "peak_date": "2026-06-22",
     "peak": 300.77,
-    "drawdown_pct": -84.1,
-    "breakeven_pct": 530.7,
+    "drawdown_pct": -84.2,
+    "breakeven_pct": 531.6,
     "days_since_peak": 164,
     "low": 30.88,
     "low_date": "2026-11-20",
@@ -80,9 +80,9 @@
   },
   "VIX": {
     "date": "2026-12-03",
-    "close": 18.57,
+    "close": 18.43,
     "prev_close": 18.38,
-    "chg_pct": 1.03,
+    "chg_pct": 0.27,
     "last10": {
       "11/20": 35.89,
       "11/23": 26.62,
@@ -93,15 +93,15 @@
       "11/30": 21.96,
       "12/01": 19.26,
       "12/02": 18.38,
-      "12/03": 18.57
+      "12/03": 18.43
     },
     "max20": 35.89,
     "max20_date": "2026-11-20"
   },
   "fear_greed": {
-    "score": 46.9,
+    "score": 47.2,
     "rating": "neutral",
-    "timestamp": "2026-12-03T20:59:59+00:00",
+    "timestamp": "2026-12-03T21:11:04+00:00",
     "prev_close": 32.4,
     "prev_week": 21.3
   },
@@ -130,6 +130,6 @@
   },
   "usdkrw": {
     "date": "2026-12-03",
-    "value": 1317.9
+    "value": 1319.3
   }
 }
