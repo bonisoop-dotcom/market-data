@@ -151,6 +151,38 @@ try:
 except Exception as e:
     out["errors"].append(f"sox_breadth: {e}")
 
+# 4-3) 나스닥100 선물 투기 포지션 (CFTC 주간, 참고 지표)
+#      E-mini 나스닥100(코드 209742). 순포지션 = 매수 - 매도. 최근 3년(156주) 중 하위 몇 %인지.
+#      legacy = 비상업(투기) 계정, tff = 레버리지 펀드. 화요일 기준 자료를 금요일 오후(미 동부)에 공개.
+def cot(dataset, lcol, scol):
+    q = ("https://publicreporting.cftc.gov/resource/%s.json?cftc_contract_market_code=209742"
+         "&$order=report_date_as_yyyy_mm_dd%%20DESC&$limit=200" % dataset)
+    rows = json.loads(get(q, timeout=60))
+    if not rows:
+        raise RuntimeError("no rows")
+    if lcol not in rows[0]:
+        raise RuntimeError(f"missing {lcol}; keys={sorted(rows[0])[:40]}")
+    df = pd.DataFrame(rows)
+    df["date"] = df["report_date_as_yyyy_mm_dd"].str[:10]
+    df["net"] = df[lcol].astype(float) - df[scol].astype(float)
+    df["oi"] = df["open_interest_all"].astype(float)
+    df = df.sort_values("date").drop_duplicates("date").tail(156)
+    cur = df.net.iloc[-1]
+    pct = float((df.net.iloc[:-1] < cur).mean() * 100)
+    return {"date": df.date.iloc[-1], "net": int(cur), "net_oi_pct": round(float(cur / df.oi.iloc[-1] * 100), 1),
+            "pct_3y": round(pct, 1), "prev_date": df.date.iloc[-2], "prev_net": int(df.net.iloc[-2]),
+            "prev_pct_3y": round(float((df.net.iloc[:-2] < df.net.iloc[-2]).mean() * 100), 1),
+            "weeks": int(len(df)), "last8": {r.date[5:]: int(r.net) for r in df.tail(8).itertuples()}}
+
+try:
+    out["ndx_cot"] = {"legacy_noncomm": cot("6dca-aqww", "noncomm_positions_long_all", "noncomm_positions_short_all")}
+    try:
+        out["ndx_cot"]["tff_levfunds"] = cot("gpe5-46if", "lev_money_positions_long", "lev_money_positions_short")
+    except Exception as e:
+        out["errors"].append(f"ndx_cot_tff: {e}")
+except Exception as e:
+    out["errors"].append(f"ndx_cot: {e}")
+
 # 5) 원달러 환율
 try:
     fx = yf.download("KRW=X", period="1mo", progress=False)["Close"].dropna()
