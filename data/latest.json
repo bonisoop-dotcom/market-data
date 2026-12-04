@@ -1,7 +1,6 @@
 {
-  "generated_utc": "2026-12-03T22:18:07Z",
+  "generated_utc": "2026-12-04T10:48:23Z",
   "errors": [
-    "us2y: use treasury / treasury: HTTP Error 404: Not Found",
     "hy_oas: The read operation timed out"
   ],
   "SOXL": {
@@ -73,7 +72,7 @@
       "12/02": 9626.8,
       "12/03": 10002.29
     },
-    "ma20": 9585.93,
+    "ma20": 9585.92,
     "ma200": 10971.97,
     "prior20_low": 8408.59,
     "new_low": false
@@ -99,18 +98,25 @@
     "max20_date": "2026-11-20"
   },
   "fear_greed": {
-    "score": 47.2,
+    "score": 47.1,
     "rating": "neutral",
-    "timestamp": "2026-12-03T22:01:01+00:00",
-    "prev_close": 32.4,
-    "prev_week": 21.3
+    "timestamp": "2026-12-04T10:29:16+00:00",
+    "prev_close": 47.1,
+    "prev_week": 29.5
+  },
+  "us2y": {
+    "date": "2026-12-03",
+    "value": 4.86,
+    "chg_1m": 0.27,
+    "max_3m": 4.92,
+    "src": "treasury"
   },
   "breadth": {
     "date": "2026-12-03",
-    "above200_pct": 61.4,
-    "new_highs": 17,
+    "above200_pct": 61.6,
+    "new_highs": 16,
     "new_lows": 3,
-    "n": 498
+    "n": 497
   },
   "sox_breadth": {
     "date": "2026-12-03",
@@ -129,7 +135,7 @@
     "missing": []
   },
   "usdkrw": {
-    "date": "2026-12-03",
-    "value": 1319.3
+    "date": "2026-12-04",
+    "value": 1322.0
   }
 }
