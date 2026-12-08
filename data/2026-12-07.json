@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T22:18:04Z",
+  "generated_utc": "2026-12-08T07:16:30Z",
   "errors": [
     "hy_oas: The read operation timed out"
   ],
@@ -100,9 +100,9 @@
   "fear_greed": {
     "score": 32.0,
     "rating": "fear",
-    "timestamp": "2026-12-07T22:00:00+00:00",
-    "prev_close": 39.8,
-    "prev_week": 30.0
+    "timestamp": "2026-12-08T01:00:00+00:00",
+    "prev_close": 32.0,
+    "prev_week": 32.5
   },
   "us2y": {
     "date": "2026-12-07",
@@ -120,19 +120,17 @@
   },
   "sox_breadth": {
     "date": "2026-12-07",
-    "above200_pct": 13.8,
-    "above50_pct": 13.8,
+    "above200_pct": 13.3,
+    "above50_pct": 13.3,
     "above200": [
       "ENTG",
       "LSCC",
       "NXPI",
       "TXN"
     ],
-    "n": 29,
+    "n": 30,
     "members_asof": "2026-11-02",
-    "missing": [
-      "SITM"
-    ]
+    "missing": []
   },
   "ndx_cot": {
     "legacy_noncomm": {
@@ -177,7 +175,7 @@
     }
   },
   "usdkrw": {
-    "date": "2026-12-07",
-    "value": 1312.8
+    "date": "2026-12-08",
+    "value": 1320.7
   }
 }
