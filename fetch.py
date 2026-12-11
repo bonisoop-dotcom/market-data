@@ -151,6 +151,24 @@ try:
 except Exception as e:
     out["errors"].append(f"sox_breadth: {e}")
 
+# 4-2b) SOX 30종목의 11/20 저점(종가) 대비 위치 (참고 지표, 지수 신저점 vs 종목 괴리 확인용)
+#       below = 기준일 종가가 11/20 종가보다 낮은 종목, near = 11/20 종가 대비 +3% 이내
+SOX_LOW_REF = "2026-11-20"
+try:
+    cc = c.ffill()
+    ref = cc.loc[cc.index.strftime("%Y-%m-%d") == SOX_LOW_REF].iloc[-1]
+    lst = cc.iloc[-1]
+    vs = ((lst / ref - 1) * 100).dropna().round(1).sort_values()
+    out["sox_vs_low"] = {"date": cc.index[-1].strftime("%Y-%m-%d"), "ref_date": SOX_LOW_REF,
+                         "n": int(len(vs)),
+                         "below_n": int((vs < 0).sum()), "below": vs[vs < 0].index.tolist(),
+                         "near_n": int(((vs >= 0) & (vs <= 3)).sum()),
+                         "near": vs[(vs >= 0) & (vs <= 3)].index.tolist(),
+                         "median_pct": round(float(vs.median()), 1),
+                         "pct": {k: float(v) for k, v in vs.items()}}
+except Exception as e:
+    out["errors"].append(f"sox_vs_low: {e}")
+
 # 4-3) 나스닥100 선물 투기 포지션 (CFTC 주간, 참고 지표)
 #      E-mini 나스닥100(코드 209742). 순포지션 = 매수 - 매도. 최근 3년(156주) 중 하위 몇 %인지.
 #      legacy = 비상업(투기) 계정, tff = 레버리지 펀드. 화요일 기준 자료를 금요일 오후(미 동부)에 공개.
