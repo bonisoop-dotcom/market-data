@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T22:18:07Z",
+  "generated_utc": "2026-12-11T06:12:56Z",
   "errors": [
     "hy_oas: The read operation timed out"
   ],
@@ -100,9 +100,9 @@
   "fear_greed": {
     "score": 24.1,
     "rating": "extreme fear",
-    "timestamp": "2026-12-10T22:01:18+00:00",
-    "prev_close": 28.8,
-    "prev_week": 41.9
+    "timestamp": "2026-12-11T01:00:00+00:00",
+    "prev_close": 24.1,
+    "prev_week": 33.7
   },
   "us2y": {
     "date": "2026-12-10",
@@ -129,6 +129,65 @@
     "n": 30,
     "members_asof": "2026-11-02",
     "missing": []
+  },
+  "sox_vs_low": {
+    "date": "2026-12-10",
+    "ref_date": "2026-11-20",
+    "n": 30,
+    "below_n": 9,
+    "below": [
+      "CRDO",
+      "ADI",
+      "AMD",
+      "LRCX",
+      "AMAT",
+      "ASML",
+      "ALAB",
+      "ARM",
+      "Q"
+    ],
+    "near_n": 6,
+    "near": [
+      "NVDA",
+      "QCOM",
+      "ON",
+      "TSM",
+      "GFS",
+      "TXN"
+    ],
+    "median_pct": 2.8,
+    "pct": {
+      "CRDO": -13.1,
+      "ADI": -5.2,
+      "AMD": -4.0,
+      "LRCX": -2.9,
+      "AMAT": -1.9,
+      "ASML": -1.5,
+      "ALAB": -0.5,
+      "ARM": -0.1,
+      "Q": -0.1,
+      "NVDA": 0.0,
+      "QCOM": 1.3,
+      "ON": 1.4,
+      "TSM": 1.7,
+      "GFS": 2.2,
+      "TXN": 2.3,
+      "MCHP": 3.2,
+      "TER": 3.3,
+      "INTC": 3.9,
+      "TSEM": 5.1,
+      "AVGO": 6.0,
+      "NXPI": 6.9,
+      "KLAC": 7.4,
+      "ENTG": 8.1,
+      "MTSI": 11.5,
+      "MPWR": 12.9,
+      "SITM": 12.9,
+      "MRVL": 18.7,
+      "MU": 19.4,
+      "COHR": 27.8,
+      "LSCC": 39.1
+    }
   },
   "ndx_cot": {
     "legacy_noncomm": {
@@ -173,7 +232,7 @@
     }
   },
   "usdkrw": {
-    "date": "2026-12-10",
-    "value": 1329.8
+    "date": "2026-12-11",
+    "value": 1327.1
   }
 }
