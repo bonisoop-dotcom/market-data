@@ -1,7 +1,8 @@
 {
-  "generated_utc": "2026-12-14T22:17:59Z",
+  "generated_utc": "2026-12-16T09:37:13Z",
   "errors": [
-    "hy_oas: The read operation timed out"
+    "hy_oas: The read operation timed out",
+    "breadth: only 1 of 503 stocks downloaded"
   ],
   "SOXL": {
     "date": "2026-12-14",
@@ -98,25 +99,18 @@
     "max20_date": "2026-11-20"
   },
   "fear_greed": {
-    "score": 23.9,
+    "score": 22.1,
     "rating": "extreme fear",
-    "timestamp": "2026-12-14T22:00:58+00:00",
-    "prev_close": 24.5,
-    "prev_week": 31.3
+    "timestamp": "2026-12-16T09:21:16+00:00",
+    "prev_close": 22.1,
+    "prev_week": 27.9
   },
   "us2y": {
-    "date": "2026-12-14",
-    "value": 4.72,
-    "chg_1m": -0.14,
+    "date": "2026-12-15",
+    "value": 4.67,
+    "chg_1m": -0.21,
     "max_3m": 4.92,
     "src": "treasury"
-  },
-  "breadth": {
-    "date": "2026-12-14",
-    "above200_pct": 46.6,
-    "new_highs": 1,
-    "new_lows": 20,
-    "n": 500
   },
   "sox_breadth": {
     "date": "2026-12-14",
@@ -234,7 +228,7 @@
     }
   },
   "usdkrw": {
-    "date": "2026-12-14",
-    "value": 1324.3
+    "date": "2026-12-16",
+    "value": 1356.8
   }
 }
