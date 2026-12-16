@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T09:37:13Z",
+  "generated_utc": "2026-12-16T09:44:54Z",
   "errors": [
     "hy_oas: The read operation timed out",
     "breadth: only 1 of 503 stocks downloaded"
@@ -101,7 +101,7 @@
   "fear_greed": {
     "score": 22.1,
     "rating": "extreme fear",
-    "timestamp": "2026-12-16T09:21:16+00:00",
+    "timestamp": "2026-12-16T09:26:31+00:00",
     "prev_close": 22.1,
     "prev_week": 27.9
   },
@@ -229,6 +229,6 @@
   },
   "usdkrw": {
     "date": "2026-12-16",
-    "value": 1356.8
+    "value": 1357.4
   }
 }
