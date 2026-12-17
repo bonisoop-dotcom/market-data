@@ -1,14 +1,17 @@
 {
-  "generated_utc": "2026-12-16T22:19:37Z",
+  "generated_utc": "2026-12-17T01:54:28Z",
   "errors": [
-    "hy_oas: The read operation timed out"
+    "hy_oas: The read operation timed out",
+    "breadth: only 0 of 503 stocks downloaded",
+    "sox_breadth: only 0 of 30 members downloaded"
   ],
   "SOXL": {
-    "date": "2026-12-16",
-    "close": 35.96,
-    "prev_close": 30.14,
-    "chg_pct": 19.31,
+    "date": "2026-12-15",
+    "close": 30.14,
+    "prev_close": 30.71,
+    "chg_pct": -1.86,
     "last10": {
+      "12/02": 42.1,
       "12/03": 47.62,
       "12/04": 38.2,
       "12/07": 33.36,
@@ -17,14 +20,13 @@
       "12/10": 30.56,
       "12/11": 33.73,
       "12/14": 30.71,
-      "12/15": 30.14,
-      "12/16": 35.96
+      "12/15": 30.14
     },
     "peak_date": "2026-06-22",
     "peak": 300.77,
-    "drawdown_pct": -88.0,
-    "breakeven_pct": 736.4,
-    "days_since_peak": 177,
+    "drawdown_pct": -90.0,
+    "breakeven_pct": 897.9,
+    "days_since_peak": 176,
     "low": 30.14,
     "low_date": "2026-12-15",
     "low_dd_pct": -90.0
@@ -100,7 +102,7 @@
   "fear_greed": {
     "score": 22.6,
     "rating": "extreme fear",
-    "timestamp": "2026-12-16T22:02:15+00:00",
+    "timestamp": "2026-12-16T23:59:53+00:00",
     "prev_close": 22.1,
     "prev_week": 27.9
   },
@@ -111,77 +113,65 @@
     "max_3m": 4.92,
     "src": "treasury"
   },
-  "breadth": {
-    "date": "2026-12-16",
-    "above200_pct": 43.4,
-    "new_highs": 1,
-    "new_lows": 12,
-    "n": 500
-  },
-  "sox_breadth": {
-    "date": "2026-12-16",
-    "above200_pct": 23.3,
-    "above50_pct": 30.0,
-    "above200": [
-      "AMD",
-      "ENTG",
-      "LSCC",
-      "MPWR",
-      "MU",
-      "NXPI",
-      "TXN"
-    ],
-    "n": 30,
-    "members_asof": "2026-11-02",
-    "missing": []
-  },
   "sox_vs_low": {
     "date": "2026-12-16",
     "ref_date": "2026-11-20",
     "n": 30,
-    "below_n": 3,
+    "below_n": 11,
     "below": [
       "CRDO",
       "ADI",
-      "NVDA"
-    ],
-    "near_n": 2,
-    "near": [
+      "LRCX",
+      "NVDA",
       "AMAT",
-      "LRCX"
+      "QCOM",
+      "AMD",
+      "TXN",
+      "Q",
+      "ON",
+      "TSM"
     ],
-    "median_pct": 7.2,
+    "near_n": 6,
+    "near": [
+      "INTC",
+      "ASML",
+      "GFS",
+      "MCHP",
+      "ARM",
+      "NXPI"
+    ],
+    "median_pct": 2.6,
     "pct": {
-      "CRDO": -7.2,
-      "ADI": -1.9,
-      "NVDA": -1.8,
-      "AMAT": 0.8,
-      "LRCX": 0.9,
-      "TXN": 3.6,
-      "INTC": 4.6,
-      "TSM": 4.6,
-      "QCOM": 4.8,
-      "ASML": 5.0,
-      "GFS": 5.7,
-      "ON": 6.3,
-      "Q": 6.4,
-      "MCHP": 7.0,
-      "AMD": 7.1,
-      "NXPI": 7.4,
-      "KLAC": 11.1,
-      "ARM": 12.2,
-      "ALAB": 15.0,
-      "TER": 16.1,
-      "AVGO": 18.5,
-      "TSEM": 18.6,
-      "MPWR": 21.1,
-      "ENTG": 21.5,
-      "MTSI": 27.1,
-      "SITM": 28.9,
-      "MRVL": 30.2,
-      "MU": 34.9,
-      "COHR": 38.3,
-      "LSCC": 73.4
+      "CRDO": -15.6,
+      "ADI": -6.6,
+      "LRCX": -6.5,
+      "NVDA": -5.0,
+      "AMAT": -4.1,
+      "QCOM": -2.6,
+      "AMD": -2.0,
+      "TXN": -1.8,
+      "Q": -0.7,
+      "ON": -0.4,
+      "TSM": -0.4,
+      "INTC": 0.1,
+      "ASML": 0.5,
+      "GFS": 1.1,
+      "MCHP": 2.4,
+      "ARM": 2.8,
+      "NXPI": 2.8,
+      "ALAB": 4.1,
+      "KLAC": 4.6,
+      "TER": 6.4,
+      "TSEM": 6.6,
+      "ENTG": 8.2,
+      "MPWR": 12.1,
+      "AVGO": 15.0,
+      "SITM": 15.6,
+      "MTSI": 18.7,
+      "MRVL": 22.0,
+      "MU": 25.0,
+      "COHR": 34.2,
+      "LSCC": 59.9
     }
   },
   "ndx_cot": {
@@ -227,7 +217,7 @@
     }
   },
   "usdkrw": {
-    "date": "2026-12-16",
-    "value": 1354.9
+    "date": "2026-12-17",
+    "value": 1351.5
   }
 }
