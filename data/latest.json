@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T22:19:23Z",
+  "generated_utc": "2026-12-18T00:57:59Z",
   "errors": [
     "hy_oas: The read operation timed out"
   ],
@@ -100,7 +100,7 @@
   "fear_greed": {
     "score": 32.0,
     "rating": "fear",
-    "timestamp": "2026-12-17T21:59:11+00:00",
+    "timestamp": "2026-12-17T23:59:52+00:00",
     "prev_close": 22.6,
     "prev_week": 24.5
   },
@@ -221,7 +221,7 @@
     }
   },
   "usdkrw": {
-    "date": "2026-12-17",
-    "value": 1340.1
+    "date": "2026-12-18",
+    "value": 1338.0
   }
 }
