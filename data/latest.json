@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T02:10:30Z",
+  "generated_utc": "2026-12-30T02:32:42Z",
   "errors": [
     "hy_oas: The read operation timed out",
     "breadth: only 0 of 503 stocks downloaded",
@@ -204,6 +204,6 @@
   },
   "usdkrw": {
     "date": "2026-12-30",
-    "value": 1337.2
+    "value": 1336.0
   }
 }
