@@ -1,7 +1,10 @@
 {
-  "generated_utc": "2026-12-30T22:19:29Z",
+  "generated_utc": "2027-01-01T02:05:04Z",
   "errors": [
-    "hy_oas: The read operation timed out"
+    "us2y: use treasury / treasury: HTTP Error 404: Not Found",
+    "hy_oas: The read operation timed out",
+    "breadth: only 0 of 503 stocks downloaded",
+    "sox_breadth: only 0 of 30 members downloaded"
   ],
   "SOXL": {
     "date": "2026-12-30",
@@ -30,12 +33,11 @@
     "low_dd_pct": -90.0
   },
   "IXIC": {
-    "date": "2026-12-30",
-    "close": 24729.82,
-    "prev_close": 24936.33,
-    "chg_pct": -0.83,
+    "date": "2026-12-31",
+    "close": 24493.17,
+    "prev_close": 24729.82,
+    "chg_pct": -0.96,
     "last10": {
-      "12/16": 23448.5,
       "12/17": 24420.18,
       "12/18": 24888.18,
       "12/21": 25017.28,
@@ -44,24 +46,24 @@
       "12/24": 25187.15,
       "12/28": 25090.63,
       "12/29": 24936.33,
-      "12/30": 24729.82
+      "12/30": 24729.82,
+      "12/31": 24493.17
     },
     "peak_date": "2026-10-06",
     "peak": 27600.0,
-    "drawdown_pct": -10.4,
-    "breakeven_pct": 11.6,
-    "days_since_peak": 85,
+    "drawdown_pct": -11.3,
+    "breakeven_pct": 12.7,
+    "days_since_peak": 86,
     "low": 22617.73,
     "low_date": "2026-11-20",
     "low_dd_pct": -18.1
   },
   "SOX": {
-    "date": "2026-12-30",
-    "close": 9491.35,
-    "prev_close": 9634.8,
-    "chg_pct": -1.49,
+    "date": "2026-12-31",
+    "close": 9339.92,
+    "prev_close": 9491.35,
+    "chg_pct": -1.6,
     "last10": {
-      "12/16": 9369.93,
       "12/17": 10180.03,
       "12/18": 10194.41,
       "12/21": 10125.62,
@@ -70,20 +72,20 @@
       "12/24": 9743.25,
       "12/28": 9825.07,
       "12/29": 9634.8,
-      "12/30": 9491.35
+      "12/30": 9491.35,
+      "12/31": 9339.92
     },
-    "ma20": 9494.64,
-    "ma200": 11105.43,
+    "ma20": 9480.3,
+    "ma200": 11112.94,
     "prior20_low": 8794.95,
     "new_low": false
   },
   "VIX": {
-    "date": "2026-12-30",
-    "close": 16.82,
-    "prev_close": 15.55,
-    "chg_pct": 8.17,
+    "date": "2026-12-31",
+    "close": 17.69,
+    "prev_close": 16.82,
+    "chg_pct": 5.17,
     "last10": {
-      "12/16": 23.77,
       "12/17": 20.38,
       "12/18": 17.39,
       "12/21": 17.0,
@@ -92,50 +94,21 @@
       "12/24": 14.82,
       "12/28": 15.43,
       "12/29": 15.55,
-      "12/30": 16.82
+      "12/30": 16.82,
+      "12/31": 17.69
     },
     "max20": 26.23,
     "max20_date": "2026-12-10"
   },
   "fear_greed": {
-    "score": 44.4,
+    "score": 40.8,
     "rating": "fear",
-    "timestamp": "2026-12-30T21:59:19+00:00",
-    "prev_close": 49.2,
-    "prev_week": 51.7
-  },
-  "us2y": {
-    "date": "2026-12-30",
-    "value": 4.83,
-    "chg_1m": 0.09,
-    "max_3m": 4.89,
-    "src": "treasury"
-  },
-  "breadth": {
-    "date": "2026-12-30",
-    "above200_pct": 53.8,
-    "new_highs": 10,
-    "new_lows": 3,
-    "n": 500
-  },
-  "sox_breadth": {
-    "date": "2026-12-30",
-    "above200_pct": 20.0,
-    "above50_pct": 23.3,
-    "above200": [
-      "AMD",
-      "AVGO",
-      "LSCC",
-      "MPWR",
-      "NXPI",
-      "TXN"
-    ],
-    "n": 30,
-    "members_asof": "2026-11-02",
-    "missing": []
+    "timestamp": "2026-12-31T23:59:57+00:00",
+    "prev_close": 44.4,
+    "prev_week": 52.4
   },
   "sox_vs_low": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "ref_date": "2026-11-20",
     "n": 30,
     "below_n": 3,
@@ -225,7 +198,7 @@
     }
   },
   "usdkrw": {
-    "date": "2026-12-30",
-    "value": 1335.1
+    "date": "2026-12-31",
+    "value": 1333.6
   }
 }
